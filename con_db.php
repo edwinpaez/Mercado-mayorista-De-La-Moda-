@@ -1,9 +1,7 @@
 <?php 
 
 
-$conex = mysqli_connect("localhost","root","","mercado");
-
-
+$conex = mysqli_connect("localhost","root","","registro");  
 
 
 ?>
